@@ -1,0 +1,103 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+/* Media Section */
+#media {
+    padding: 30px;
+    text-align: center;
+    background: #f9f9f9;
+}
+
+#media h2 {
+    margin-bottom: 20px;
+    color: #2e7d32;
+}
+
+/* Image Container */
+.image-container {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* Images */
+.image-container img {
+    width: 22%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+/* Hover Effect */
+.image-container img:hover {
+    transform: scale(1.05);
+}
+
+/* Video Section */
+.video-container {
+    margin-top: 25px;
+}
+
+/* Video Styling */
+.video-container video {
+    width: 400%;
+    max-width: 300px;
+    border-radius: 10px;
+}
+@media (max-width: 768px) {
+    .image-container img {
+        width: 45%;
+    }
+
+    .video-container video {
+        width: 100%;
+    }
+}
+/* Header */
+header {
+    background: #2e7d32;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Sections */
+section {
+    padding: 20px;
+    margin: 20px;
+    background: white;
+    border-radius: 10px;
+}
+.section-img {
+    width: 100%;
+    max-height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.card-img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+/* Cards */
+.card {
+    background: #e8f5e9;
+    padding: 15px;
+    margin: 10px 0;
+    border-left: 5px solid green;
+}
+
+/* Footer */
+footer {
+    background: #2e7d32;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
